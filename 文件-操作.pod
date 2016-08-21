@@ -1,7 +1,7 @@
 
 #文件操作 open（） 
 #open("路径 + 文件名",”读写模式") 
-f=open('filepath','w') 
+    f=open('filepath','w') 
 #读写模式： 
 # r只读,r+读写,w新建(会覆盖原有文件),a追加,b二进制文件 
 #常用读写模式 
@@ -44,3 +44,4 @@ f = open("c:\\temp.txt","r")
 lines = f.readlines()           #读取全部内容  
 for line in lines  
 print line 
+C<>C<B<>>
