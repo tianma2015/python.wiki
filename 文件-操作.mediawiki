@@ -21,27 +21,27 @@
 #ab+    以二进制读写模式打开  
 #W      若文件存在，首先要清空，然后重新创建文件 
 #a      把所有的数据追加到文件的尾部，即使seek指在其他的位置，如果文件不存在，则重新创建 
-f.read([size]) 
+    f.read([size]) 
 #size未指定则返回整个文件,如果文件大小>2倍内存则有问题.f.read()读到文件尾时返回""(空字串) 
-file.readline()  
+    file.readline()  
 #返回一行 
-file.readline([size])  
+    file.readline([size])  
 #返回包含size行的列表,size 未指定则返回全部行 
-for line in f: print line  
+    for line in f: print line  
 #通过迭代器访问 
-f.write("hello\n")  
+    f.write("hello\n")  
 #如果要写入字符串以外的数据,先将他转换为字符串. 
-f.tell()  
+    f.tell()  
 #返回一个整数,表示当前文件指针的位置(就是到文件头的比特数). 
-f.seek(偏移量,[起始位置]) 
+    f.seek(偏移量,[起始位置]) 
 #用来移动文件指针。偏移量:单位:比特,可正可负 
 #起始位置:0-文件头,默认值;1-当前位置;2-文件尾 
-f.close()  
+    f.close()  
 #关闭文件 
-f = open("c:\\temp.txt","r+")   #可读可写模式  
-f.write("123")                  #写入字符串 
-f = open("c:\\temp.txt","r")  
-lines = f.readlines()           #读取全部内容  
-for line in lines  
-print line 
+    f = open("c:\\temp.txt","r+")   #可读可写模式  
+    f.write("123")                  #写入字符串 
+    f = open("c:\\temp.txt","r")  
+    lines = f.readlines()           #读取全部内容  
+    for line in lines  
+    print line 
 C<>C<B<>>
