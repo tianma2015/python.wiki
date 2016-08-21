@@ -39,9 +39,9 @@
     f.close()  
 #关闭文件 
     f = open("c:\\temp.txt","r+")   #可读可写模式  
-    f.write("123")                  #写入字符串 
+        f.write("123")                  #写入字符串 
     f = open("c:\\temp.txt","r")  
-    lines = f.readlines()           #读取全部内容  
+        lines = f.readlines()           #读取全部内容  
     for line in lines  
-    print line 
+        print line 
 C<>C<B<>>
